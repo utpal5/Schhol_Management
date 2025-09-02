@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Springfield Elementary School",
+    "address": "742 Evergreen Terrace, Springfield Downtown Area",
+    "city": "Springfield",
+    "state": "Illinois",
+    "contact": "5551234567",
+    "email_id": "contact@springfield-elementary.edu",
+    "image": "default.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Riverside High School",
+    "address": "123 River Road, Near Central Park",
+    "city": "Riverside",
+    "state": "California",
+    "contact": "5559876543",
+    "email_id": "info@riverside-high.edu",
+    "image": "default.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Oak Valley Academy",
+    "address": "456 Oak Street, Valley District",
+    "city": "Oak Valley",
+    "state": "Texas",
+    "contact": "5555551234",
+    "email_id": "admissions@oakvalley-academy.edu",
+    "image": "default.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Greenwood International School",
+    "address": "789 Pine Avenue, International District",
+    "city": "Greenwood",
+    "state": "New York",
+    "contact": "5551112222",
+    "email_id": "hello@greenwood-international.edu",
+    "image": "default.jpg"
+  }
+]
